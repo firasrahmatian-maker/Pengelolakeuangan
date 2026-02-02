@@ -1,0 +1,11 @@
+{
+  "saldo": 20.0,
+  "transaksi": [
+    {
+      "type": "pemasukan",
+      "jumlah": 20.0,
+      "keterangan": "uang jajan",
+      "waktu": "2026-02-02T01:19:11.563869"
+    }
+  ]
+}
